@@ -1,0 +1,9 @@
+# Promo video project dependencies & large build artifacts
+promo/node_modules/
+promo/out/
+promo/public/audio/
+promo/.remotion/
+promo/verify_frames/
+*.pyc
+__pycache__/
+promo
